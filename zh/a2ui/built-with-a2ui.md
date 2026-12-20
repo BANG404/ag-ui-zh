@@ -26,12 +26,13 @@ Google 及其他公司的团队在其产品中使用 A2UI。以下是他们构�
 
 ## 各团队构建了什么
 
-![一个办公用品盈利能力跟踪器信息流，包含指标卡片和条形图，显示在 Claude 对话和 Alation Data Products App 中。](/docs-assets/build-with-a2ui--alation-feed.5602582c.webp)
+![一个办公用品盈利能力跟踪器信息流，包含指标卡片和条形图，显示在 Claude 对话和 Alation Data Products App 中。](https://a2ui.org/docs-assets/build-with-a2ui--alation-feed.5602582c.webp)
 
 同一个 Alation 信息流在 Claude（左）和 Alation 的 Data Products App（右）中渲染。
 
 Alation·Alation AIOS
 
+<span id="alation"></span>
 ### Alation 使用 A2UI 在其自有应用以及 Claude 等 AI 助手中展示其 AI 生成的数据信息流。
 
 Alation 智能操作系统（AIOS）使用 A2UI 构建其信息流：指标卡片、图表等。每个图表都可以显示其背后的 SQL 查询和数据。
@@ -40,12 +41,13 @@ Alation 智能操作系统（AIOS）使用 A2UI 构建其信息流：指标卡�
 
 * [Alation ↗](https://www.alation.com)
 
-![Lynx GenUI Playground，左侧是 A2UI 的 createSurface 和 updateComponents 消息，右侧是在手机边框中渲染的京都旅行规划器。](/docs-assets/build-with-a2ui--lynx-kyoto.47709914.webp)
+![Lynx GenUI Playground，左侧是 A2UI 的 createSurface 和 updateComponents 消息，右侧是在手机边框中渲染的京都旅行规划器。](https://a2ui.org/docs-assets/build-with-a2ui--lynx-kyoto.47709914.webp)
 
 在 Lynx GenUI Playground 中，A2UI 消息（左）在 Lynx 中原生渲染为京都旅行规划器（右）。
 
 ByteDance·Lynx
 
+<span id="bytedance"></span>
 ### ByteDance 将 A2UI 渲染器内置到 Lynx 中，Lynx 是其面向移动端、Web 和桌面应用的开源框架。
 
 ByteDance 于 2026 年 6 月发布了面向其跨平台框架 Lynx 的 A2UI 渲染器。Lynx 可保持流式界面的流畅，并附带一组基于其 lynx-ui 库构建的默认组件。
@@ -56,24 +58,26 @@ ByteDance 于 2026 年 6 月发布了面向其跨平台框架 Lynx 的 A2UI 渲�
 * [Lynx A2UI 文档 ↗](https://lynxjs.org/next/react/genui/a2ui.html)
 * [源代码 ↗](https://github.com/lynx-family/lynx-stack/tree/main/packages/genui/a2ui)
 
-![Jira 中的一个智能体询问要为便签颜色功能编写多少个测试用例，提供四个选项、一个填写其他答案的字段，以及“跳过”和“发送答案”按钮。](/docs-assets/build-with-a2ui--jira-follow-up.1451f432.webp)
+![Jira 中的一个智能体询问要为便签颜色功能编写多少个测试用例，提供四个选项、一个填写其他答案的字段，以及“跳过”和“发送答案”按钮。](https://a2ui.org/docs-assets/build-with-a2ui--jira-follow-up.1451f432.webp)
 
 智能体在 Jira 工作项中向团队询问后续问题。
 
 Atlassian·Jira
 
+<span id="atlassian"></span>
 ### Atlassian 正在将 A2UI 引入 Jira，团队可以在其中将工作项分配给 AI 智能体。
 
 当智能体需要团队提供后续信息才能完成工作项时（例如缺少某个细节或需要做出决定），它会在工作项中通过交互式卡片提问，团队可以直接在 Jira 中回答。
 
 * [Jira 中的 AI 智能体 ↗](https://www.atlassian.com/software/jira/dev)
 
-![Gemini Notebook 中用于幻灯片演示文稿的两张卡片：一张选项卡片，用于选择演讲者幻灯片或详细演示文稿以及要关注的主题；另一张审核卡片，用于在生成前检查格式、长度、语言、幻灯片重点和视觉风格。](/docs-assets/build-with-a2ui--gemini-notebook-slides.135b616d.webp)
+![Gemini Notebook 中用于幻灯片演示文稿的两张卡片：一张选项卡片，用于选择演讲者幻灯片或详细演示文稿以及要关注的主题；另一张审核卡片，用于在生成前检查格式、长度、语言、幻灯片重点和视觉风格。](https://a2ui.org/docs-assets/build-with-a2ui--gemini-notebook-slides.135b616d.webp)
 
 Gemini Notebook 中的选项卡片（左）和审核卡片（右）。
 
 Gemini·Gemini Notebook
 
+<span id="gemini-notebook"></span>
 ### Gemini Notebook 使用 A2UI 卡片在创建幻灯片演示文稿之前确认你的需求。
 
 向 Gemini Notebook 请求一份幻灯片演示文稿，它会回复一张卡片，询问两件事：演讲者幻灯片还是详细演示文稿，以及要关注哪些主题。随后会出现一张审核卡片，列出格式、重点和视觉风格，你可以在生成前进行编辑。
@@ -87,6 +91,7 @@ Gemini·Gemini Notebook
 
 Google Cloud·Inside Gemini
 
+<span id="gemini-enterprise"></span>
 ### Gemini Enterprise 支持组织构建并注册的 A2UI 智能体。
 
 组织可以注册自己的、以 A2UI 响应的智能体。Gemini Enterprise 使用其 A2UI 组件库中的组件渲染这些响应，目前支持 A2UI 0.9.1。
@@ -95,4 +100,5 @@ Google Cloud 文档涵盖了注册智能体以及在 Cloud Run 上托管智能�
 
 ## 使用 A2UI 构建你自己的应用。
 
-[5 分钟快速上手→](/quickstart/)[演练场↗](https://go.copilotkit.ai/a2ui-playground)$npx skills add a2ui-project/a2uiCOPY
+[5 分钟快速上手→](/quickstart/)[演练场↗](https://go.copilotkit.ai/a2ui-playground)`npx skills add a2ui-project/a2ui`
+

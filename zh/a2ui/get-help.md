@@ -4,21 +4,21 @@
 
 添加我们的[官方支持的技能](https://github.com/a2ui-project/a2ui/blob/main/skills/a2ui/SKILL.md)，并提出问题或共同创作。
 
-$npx skills add a2ui-project/a2uiCOPY
+`npx skills add a2ui-project/a2ui`
 
 ## 想与经验丰富的专家合作？
 
 以下独立公司提供 A2UI 相关的咨询服务。
 
-[![CopilotKit](/docs-assets/get-help--copilotkit--logo-light.ba2578c9.svg)![CopilotKit](/docs-assets/get-help--copilotkit--logo-dark.e22d4877.svg)](https://go.copilotkit.ai/a2ui1.0-copilotkit)开发者工具
+[![CopilotKit](https://a2ui.org/docs-assets/get-help--copilotkit--logo-light.ba2578c9.svg)![CopilotKit](https://a2ui.org/docs-assets/get-help--copilotkit--logo-dark.e22d4877.svg)](https://go.copilotkit.ai/a2ui1.0-copilotkit)开发者工具
 
 演示应用界面目录
 
-[![](/docs-assets/get-help--copilotkit--primary.f178c3cd.webp)](/docs-assets/get-help--copilotkit--walkthrough.0838805c.mp4)
+[![](https://a2ui.org/docs-assets/get-help--copilotkit--primary.f178c3cd.webp)](https://a2ui.org/docs-assets/get-help--copilotkit--walkthrough.0838805c.mp4)
 
-![CopilotKit A2UI Playground 正在流式渲染 Q3 区域销售业绩仪表盘，旁边显示 13 行 A2UI Express 代码。](/docs-assets/get-help--copilotkit--primary.f178c3cd.webp)
+![CopilotKit A2UI Playground 正在流式渲染 Q3 区域销售业绩仪表盘，旁边显示 13 行 A2UI Express 代码。](https://a2ui.org/docs-assets/get-help--copilotkit--primary.f178c3cd.webp)
 
-![CopilotKit A2UI Playground 组件参考页面，显示 69 个标准组件、52 个 Playground 组件和 3 个服务器宏。](/docs-assets/get-help--copilotkit--catalog.7d1aa06c.webp)
+![CopilotKit A2UI Playground 组件参考页面，显示 69 个标准组件、52 个 Playground 组件和 3 个服务器宏。](https://a2ui.org/docs-assets/get-help--copilotkit--catalog.7d1aa06c.webp)
 
 ### A2UI Playground · 实时多目录生成式 UI
 
@@ -34,15 +34,15 @@ $npx skills add a2ui-project/a2uiCOPY
 
 [访问 CopilotKit↗](https://go.copilotkit.ai/a2ui1.0-copilotkit)
 
-[![L+R](/assets/consultants/logos/lr-light.svg)![L+R](/assets/consultants/logos/lr-dark.svg)](https://www.levinriegner.com/integrated-offerings/a2ui-consulting-development/)电子商务
+[![L+R](https://a2ui.org/assets/consultants/logos/lr-light.svg)![L+R](https://a2ui.org/assets/consultants/logos/lr-dark.svg)](https://www.levinriegner.com/integrated-offerings/a2ui-consulting-development/)电子商务
 
 演示应用界面目录
 
-[![](/assets/consultants/lr-primary.webp)](/assets/consultants/lr-walkthrough.mp4)
+[![](https://a2ui.org/assets/consultants/lr-primary.webp)](https://a2ui.org/assets/consultants/lr-walkthrough.mp4)
 
-![Alder 双屏对话式造型师，展示聊天发现功能与实时试衣间面板的配对。](/assets/consultants/lr-primary.webp)
+![Alder 双屏对话式造型师，展示聊天发现功能与实时试衣间面板的配对。](https://a2ui.org/assets/consultants/lr-primary.webp)
 
-![Alder 组件目录，列出 60 个已注册的 A2UI 商务模式。](/assets/consultants/lr-catalog.webp)
+![Alder 组件目录，列出 60 个已注册的 A2UI 商务模式。](https://a2ui.org/assets/consultants/lr-catalog.webp)
 
 ### Alder · 时尚零售对话式造型师
 
@@ -58,15 +58,15 @@ $npx skills add a2ui-project/a2uiCOPY
 
 [访问 L+R↗](https://www.levinriegner.com/integrated-offerings/a2ui-consulting-development/)
 
-[![Moonwise](/assets/consultants/logos/moonwise-light.svg)![Moonwise](/assets/consultants/logos/moonwise-dark.svg)](https://moonwise.se)金融
+[![Moonwise](https://a2ui.org/assets/consultants/logos/moonwise-light.svg)![Moonwise](https://a2ui.org/assets/consultants/logos/moonwise-dark.svg)](https://moonwise.se)金融
 
 演示应用界面目录
 
-[](/assets/consultants/moonwise-walkthrough.mp4)
+[](https://a2ui.org/assets/consultants/moonwise-walkthrough.mp4)
 
-![Homeward 财务计划，显示斯德哥尔摩公寓房源卡片和月度成本明细。](/assets/consultants/moonwise-primary.webp)
+![Homeward 财务计划，显示斯德哥尔摩公寓房源卡片和月度成本明细。](https://a2ui.org/assets/consultants/moonwise-primary.webp)
 
-![Homeward 交互式目录画廊，展示 27 个自定义金融组件和 A2UI JSON。](/assets/consultants/moonwise-catalog.webp)
+![Homeward 交互式目录画廊，展示 27 个自定义金融组件和 A2UI JSON。](https://a2ui.org/assets/consultants/moonwise-catalog.webp)
 
 ### Homeward · 对话式购房规划器
 
@@ -82,15 +82,15 @@ $npx skills add a2ui-project/a2uiCOPY
 
 [访问 Moonwise↗](https://moonwise.se)
 
-[![OakTree Apps](/assets/consultants/logos/oaktree-light.svg)![OakTree Apps](/assets/consultants/logos/oaktree-dark.svg)](https://www.oaktreeapps.com)医疗健康
+[![OakTree Apps](https://a2ui.org/assets/consultants/logos/oaktree-light.svg)![OakTree Apps](https://a2ui.org/assets/consultants/logos/oaktree-dark.svg)](https://www.oaktreeapps.com)医疗健康
 
 演示应用界面目录
 
-[](/assets/consultants/oaktree-walkthrough.mp4)
+[](https://a2ui.org/assets/consultants/oaktree-walkthrough.mp4)
 
-![VitalLoop 交互式 BloodPressureInput 小组件，旁边显示实时 A2UI JSON 载荷。](/assets/consultants/oaktree-primary.webp)
+![VitalLoop 交互式 BloodPressureInput 小组件，旁边显示实时 A2UI JSON 载荷。](https://a2ui.org/assets/consultants/oaktree-primary.webp)
 
-![VitalLoop 组件目录，显示 10 个自定义临床小组件和 18 个默认 A2UI 组件。](/assets/consultants/oaktree-catalog.webp)
+![VitalLoop 组件目录，显示 10 个自定义临床小组件和 18 个默认 A2UI 组件。](https://a2ui.org/assets/consultants/oaktree-catalog.webp)
 
 ### VitalLoop · 个人健康与生命体征追踪器
 
@@ -106,15 +106,15 @@ $npx skills add a2ui-project/a2uiCOPY
 
 [访问 OakTree Apps↗](https://www.oaktreeapps.com)
 
-[![Solid Software](/assets/consultants/logos/solid-light.webp)![Solid Software](/assets/consultants/logos/solid-dark.webp)](https://solid.software)医疗健康
+[![Solid Software](https://a2ui.org/assets/consultants/logos/solid-light.webp)![Solid Software](https://a2ui.org/assets/consultants/logos/solid-dark.webp)](https://solid.software)医疗健康
 
 预览应用界面目录
 
-[](/assets/consultants/solid-walkthrough.mp4)
+[](https://a2ui.org/assets/consultants/solid-walkthrough.mp4)
 
-![GenUI Clinic 医生简报，显示患者过敏史、抗凝警示、生命体征和实验室趋势图。](/assets/consultants/solid-primary.webp)
+![GenUI Clinic 医生简报，显示患者过敏史、抗凝警示、生命体征和实验室趋势图。](https://a2ui.org/assets/consultants/solid-primary.webp)
 
-![GenUI Clinic 目录浏览器，显示 14 个医疗小组件和 8 个 A2UI 基础原语。](/assets/consultants/solid-catalog.webp)
+![GenUI Clinic 目录浏览器，显示 14 个医疗小组件和 8 个 A2UI 基础原语。](https://a2ui.org/assets/consultants/solid-catalog.webp)
 
 ### GenUI Clinic · 诊前医生工作区
 
@@ -130,15 +130,15 @@ $npx skills add a2ui-project/a2uiCOPY
 
 [访问 Solid Software↗](https://solid.software)
 
-[![Somnio Software](/assets/consultants/logos/somnio-light.svg)![Somnio Software](/assets/consultants/logos/somnio-dark.svg)](https://somniosoftware.com)金融
+[![Somnio Software](https://a2ui.org/assets/consultants/logos/somnio-light.svg)![Somnio Software](https://a2ui.org/assets/consultants/logos/somnio-dark.svg)](https://somniosoftware.com)金融
 
 预览应用界面目录
 
-[](/assets/consultants/somnio-walkthrough.mp4)
+[](https://a2ui.org/assets/consultants/somnio-walkthrough.mp4)
 
-![Somnio Investing Companion 移动端界面，显示投资组合摘要、持仓分配和助手分析。](/assets/consultants/somnio-primary.webp)
+![Somnio Investing Companion 移动端界面，显示投资组合摘要、持仓分配和助手分析。](https://a2ui.org/assets/consultants/somnio-primary.webp)
 
-![Somnio Finance UI Kit 归因瀑布图在浅色和深色主题下的状态。](/assets/consultants/somnio-catalog.webp)
+![Somnio Finance UI Kit 归因瀑布图在浅色和深色主题下的状态。](https://a2ui.org/assets/consultants/somnio-catalog.webp)
 
 ### Investing Companion · 多状态投资组合助手
 
@@ -154,15 +154,15 @@ $npx skills add a2ui-project/a2uiCOPY
 
 [访问 Somnio Software↗](https://somniosoftware.com)
 
-[![Soverius AI](/docs-assets/get-help--soverius--logo-light.e2251ce9.svg)![Soverius AI](/docs-assets/get-help--soverius--logo-dark.efd2903f.svg)](https://soverius.ai/)AI 工程
+[![Soverius AI](https://a2ui.org/docs-assets/get-help--soverius--logo-light.e2251ce9.svg)![Soverius AI](https://a2ui.org/docs-assets/get-help--soverius--logo-dark.efd2903f.svg)](https://soverius.ai/)AI 工程
 
 演示应用界面目录
 
-[](/docs-assets/get-help--soverius--walkthrough.4ddf6612.mp4)
+[](https://a2ui.org/docs-assets/get-help--soverius--walkthrough.4ddf6612.mp4)
 
-![Soverius AI A2UI Express 浏览器演示，显示三栏 Angular 工作台和系统提示词检查器。](/docs-assets/get-help--soverius--primary.ada865d9.webp)
+![Soverius AI A2UI Express 浏览器演示，显示三栏 Angular 工作台和系统提示词检查器。](https://a2ui.org/docs-assets/get-help--soverius--primary.ada865d9.webp)
 
-![展开的系统提示词检查器，显示来自 CopilotKit Angular Standard Catalog 的 A2UI Express 组件签名。](/docs-assets/get-help--soverius--catalog.b1aab1c2.webp)
+![展开的系统提示词检查器，显示来自 CopilotKit Angular Standard Catalog 的 A2UI Express 组件签名。](https://a2ui.org/docs-assets/get-help--soverius--catalog.b1aab1c2.webp)
 
 ### A2UI Express 浏览器演示 · 带错误恢复的本地 Gemma 4 UI
 
@@ -178,15 +178,15 @@ $npx skills add a2ui-project/a2uiCOPY
 
 [访问 Soverius AI↗](https://soverius.ai/)
 
-[![Very Good Ventures](/assets/consultants/logos/vgv-light.svg)![Very Good Ventures](/assets/consultants/logos/vgv-dark.svg)](https://verygood.ventures)智能家居
+[![Very Good Ventures](https://a2ui.org/assets/consultants/logos/vgv-light.svg)![Very Good Ventures](https://a2ui.org/assets/consultants/logos/vgv-dark.svg)](https://verygood.ventures)智能家居
 
 预览应用界面目录
 
-[](/assets/consultants/vgv-walkthrough.mp4)
+[](https://a2ui.org/assets/consultants/vgv-walkthrough.mp4)
 
-![Riviera Home 壁挂式厨房显示屏，显示家庭成员角色、购物清单、晚餐计时器和家电控制。](/assets/consultants/vgv-primary.webp)
+![Riviera Home 壁挂式厨房显示屏，显示家庭成员角色、购物清单、晚餐计时器和家电控制。](https://a2ui.org/assets/consultants/vgv-primary.webp)
 
-![Riviera Home A2UI 卡片特写，包括购物清单、晚宴计时器、烤箱温度、冰箱状态和日落场景。](/assets/consultants/vgv-catalog.webp)
+![Riviera Home A2UI 卡片特写，包括购物清单、晚宴计时器、烤箱温度、冰箱状态和日落场景。](https://a2ui.org/assets/consultants/vgv-catalog.webp)
 
 ### Riviera Home · 共享厨房壁挂显示屏
 
@@ -209,3 +209,4 @@ $npx skills add a2ui-project/a2uiCOPY
 ### 添加咨询公司
 
 在 OSI 批准的许可证下发布一个可运行的开源 A2UI 参考应用，并在 [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) 上提交拉取请求，附上你的仓库、组件目录和演示媒体。
+

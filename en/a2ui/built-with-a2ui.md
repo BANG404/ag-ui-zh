@@ -26,7 +26,7 @@ Teams at Google and at other companies use A2UI in their products. Here is what 
 
 ## What each team built
 
-![An Office Supplies Profitability Tracker feed with metric cards and bar charts, shown in a Claude conversation and in the Alation Data Products App.](/docs-assets/build-with-a2ui--alation-feed.5602582c.webp)
+![An Office Supplies Profitability Tracker feed with metric cards and bar charts, shown in a Claude conversation and in the Alation Data Products App.](https://a2ui.org/docs-assets/build-with-a2ui--alation-feed.5602582c.webp)
 
 The same Alation feed rendered in Claude (left) and in Alation's Data Products App (right).
 
@@ -40,7 +40,7 @@ Ask Claude for a feed about profitable products, and the feed renders in the con
 
 * [Alation ↗](https://www.alation.com)
 
-![The Lynx GenUI Playground with A2UI createSurface and updateComponents messages on the left and a Kyoto trip planner rendered in a phone frame on the right.](/docs-assets/build-with-a2ui--lynx-kyoto.47709914.webp)
+![The Lynx GenUI Playground with A2UI createSurface and updateComponents messages on the left and a Kyoto trip planner rendered in a phone frame on the right.](https://a2ui.org/docs-assets/build-with-a2ui--lynx-kyoto.47709914.webp)
 
 In the Lynx GenUI Playground, A2UI messages (left) render natively in Lynx as a Kyoto trip planner (right).
 
@@ -56,7 +56,7 @@ In the Lynx GenUI Playground you can watch A2UI messages render natively, for ex
 * [Lynx A2UI docs ↗](https://lynxjs.org/next/react/genui/a2ui.html)
 * [Source ↗](https://github.com/lynx-family/lynx-stack/tree/main/packages/genui/a2ui)
 
-![An agent in Jira asks how many test cases to write for a sticky note colour feature, with four options, a field for another answer, and Skip and Send answers buttons.](/docs-assets/build-with-a2ui--jira-follow-up.1451f432.webp)
+![An agent in Jira asks how many test cases to write for a sticky note colour feature, with four options, a field for another answer, and Skip and Send answers buttons.](https://a2ui.org/docs-assets/build-with-a2ui--jira-follow-up.1451f432.webp)
 
 An agent asks the team for a follow-up inside a Jira work item.
 
@@ -68,7 +68,7 @@ When an agent needs a follow-up from the team to finish a work item, such as a m
 
 * [AI agents in Jira ↗](https://www.atlassian.com/software/jira/dev)
 
-![Two Gemini Notebook cards for a slide deck: an options card to pick presenter slides or a detailed deck and the topics to focus on, and a review card to check the format, length, language, slide focus and visual style before generating.](/docs-assets/build-with-a2ui--gemini-notebook-slides.135b616d.webp)
+![Two Gemini Notebook cards for a slide deck: an options card to pick presenter slides or a detailed deck and the topics to focus on, and a review card to check the format, length, language, slide focus and visual style before generating.](https://a2ui.org/docs-assets/build-with-a2ui--gemini-notebook-slides.135b616d.webp)
 
 The options card (left) and the review card (right) in Gemini Notebook.
 
@@ -95,4 +95,5 @@ The Google Cloud documentation covers registering an agent and hosting one on Cl
 
 ## Build your own with A2UI.
 
-[Run in 5 Minutes→](/quickstart/)[Playground↗](https://go.copilotkit.ai/a2ui-playground)$npx skills add a2ui-project/a2uiCOPY
+[Run in 5 Minutes→](/quickstart/)[Playground↗](https://go.copilotkit.ai/a2ui-playground)`npx skills add a2ui-project/a2ui`
+
