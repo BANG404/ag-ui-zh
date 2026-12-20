@@ -3,7 +3,8 @@ import hljs from 'highlight.js'
 import {readFileSync,existsSync,writeFileSync} from 'node:fs'
 const read=(p:string)=>readFileSync(p,'utf8')
 const ids=[...read('llms.txt').matchAll(/\(https:\/\/docs\.ag-ui\.com\/([^)]+)\.md\)/g)].map(m=>m[1])
-ids.splice(ids.indexOf('integrations/google-adk-js')+1,0,'integrations/omnara','a2ui')
+const a2uiIds=["a2ui", "a2ui/built-with-a2ui", "a2ui/concepts/actions-and-functions", "a2ui/concepts/catalogs", "a2ui/concepts/data-binding", "a2ui/concepts/glossary", "a2ui/concepts/inference-formats", "a2ui/concepts/messages", "a2ui/concepts/overview", "a2ui/concepts/sdks", "a2ui/ecosystem/extensions", "a2ui/ecosystem/renderers", "a2ui/get-help", "a2ui/guides/a2ui-in-mcp-apps", "a2ui/guides/a2ui-over-mcp", "a2ui/guides/agent-integration", "a2ui/guides/authoring-universal-components", "a2ui/guides/client-integration", "a2ui/guides/decision-models", "a2ui/guides/defining-a-catalog", "a2ui/guides/extending-the-agent-sdk", "a2ui/guides/macros", "a2ui/guides/mcp-apps-in-a2ui", "a2ui/guides/mcp-catalog", "a2ui/guides/mcp-overview", "a2ui/quickstart", "a2ui/quickstart/agent", "a2ui/quickstart/agent/mobile", "a2ui/quickstart/agent/web", "a2ui/quickstart/decision-models", "a2ui/quickstart/decision-models/agent/card-dealer", "a2ui/quickstart/decision-models/agent/typeahead", "a2ui/quickstart/step-by-step", "a2ui/roadmap", "a2ui/specification/v0.9.1-a2ui", "a2ui/specification/v0.9.1-a2ui-extension-specification", "a2ui/specification/v0.9.1-basic-catalog-implementation-guide", "a2ui/specification/v0.9.1-evolution-guide", "a2ui/specification/v0.9.1/schemas", "a2ui/specification/v1.0-a2ui", "a2ui/specification/v1.0-a2ui-extension-specification", "a2ui/specification/v1.0-basic-catalog-implementation-guide", "a2ui/specification/v1.0-evolution-guide", "a2ui/specification/v1.0-mcp-extension-specification", "a2ui/specification/v1.0/schemas", "a2ui/when-to-use-a2ui"]
+ids.splice(ids.indexOf('integrations/google-adk-js')+1,0,'integrations/omnara',...a2uiIds)
 const slug=(s:string)=>s.toLowerCase().replace(/<[^>]*>|&\w+;|[^\p{L}\p{N}\s_-]/gu,'').trim().replace(/\s+/g,'-')
 const routes=new Map(ids.map(s=>[s.replace(/\/index$/,''),s]))
 routes.set('drafts/reasoning','concepts/reasoning')
@@ -12,6 +13,7 @@ function group(s:string){
  const [a,b,c]=s.split('/')
  if(a=='spec')return b=='draft'?'协议规范 · 草案':'协议规范 · 1.0'
  if(a=='sdk')return ({js:'JavaScript',dotnet:'.NET',python:'Python'})[b]+' · '+(c.match(/encoder|proto/) && b=='js'?'编解码':c)
+ if(a=='a2ui')return 'A2UI · '+({concepts:'核心概念',guides:'集成指南',quickstart:'快速入门',specification:'协议规范',ecosystem:'生态',roadmap:'路线图'}[b]||'概览')
  return ({a2ui:'外部资源',quickstart:'快速入门',concepts:'核心概念',integrations:'框架集成',drafts:'提案',tutorials:'教程',development:'项目与社区',support:'项目与社区',openbot:'应用与迁移','migrating-to-1-0':'应用与迁移','talk-to-us':'应用与迁移'})[a]||'开始阅读'
 }
 const pages=ids.map(id=>{
@@ -41,11 +43,16 @@ const pages=ids.map(id=>{
    if(!href)return ''
    href=href.replace('subscriber.md#state-management','subscriber.md#state-change-handlers').replace('subscriber.md#usage-examples','subscriber.md#adding-subscribers-to-agents')
    if(href.startsWith('#'))return 'href="#/'+id+href+'"'
-   if(!href.startsWith('https://docs.ag-ui.com/'))return all
-   const [path,hash]=href.slice('https://docs.ag-ui.com/'.length).split('#')
-   if(path.endsWith('schema.json'))return 'href="assets/'+path.replaceAll('/','-')+'"'
-   if(path=='llms-full.txt')return 'href="full.txt"'
-   const target=routes.get(path.replace(/\.md$/,'').replace(/\/index$/,''))
+   const isAg = href.startsWith('https://docs.ag-ui.com/')
+   const isA2 = href.startsWith('https://a2ui.org/') || (id.startsWith('a2ui') && href.startsWith('/'))
+   if(!isAg && !isA2)return all
+   const base = isAg ? 'https://docs.ag-ui.com/' : 'https://a2ui.org/'
+   let path=href.startsWith('/')?href.slice(1):href.slice(base.length)
+   const [rawPath,hash]=path.split('#')
+   path=rawPath.replace(/\.md$/,'').replace(/\/index$/,'').replace(/\/$/,'')
+   if(isAg && path.endsWith('schema.json'))return 'href="assets/'+path.replaceAll('/','-')+'"'
+   if(isAg && path=='llms-full.txt')return 'href="full.txt"'
+   const target=routes.get((isA2?'a2ui/':'')+path)
    return target?'href="#/'+target+(hash?'#'+hash:'')+'"':all
   }).replace(/src="https:[^"]*\/([^/"]+\.(?:png|gif|mp4))[^"]*"/g,(m,file)=>'src="assets/'+(file=='Dojo-overview.mp4'?'dojo.mp4':file)+'"')
   .replace(/<video ([^>]+)\/>/g,'<video $1 controls></video>').replace(/autoPlay/gi,'preload="metadata"')

@@ -72,7 +72,7 @@ function render(force=false){
  document.body.classList.remove('open')
  if(p!==page||force){
   page=p;document.title=p.title+' · AG-UI 中文文档'
-  $('#source').href='https://docs.ag-ui.com/'+page.id.replace(/\/index$/,'')
+  $('#source').href=page.id.startsWith('a2ui')?'https://a2ui.org/'+page.id.slice(5).replace(/^\//,''):'https://docs.ag-ui.com/'+page.id.replace(/\/index$/,'')
   $('#crumb').textContent=page.group
   $('#language').textContent=lang==='zh'?'EN 原文':'中文译文'
   content.lang=lang==='zh'?'zh-CN':'en'
