@@ -39,7 +39,7 @@
 
 ## 生成式 UI
 
-* **[A2UI](https://github.com/google/A2UI)** — 以声明式方式生成丰富的交互界面。
+* **[A2UI](https://a2ui.org/)** — 以声明式方式生成丰富的交互界面。
 * **[MCP Apps](https://blog.modelcontextprotocol.io/posts/2025-11-21-mcp-apps/)** — 直接在聊天界面中渲染 MCP 服务器提供的交互组件。
 
 ## SDK
@@ -71,3 +71,4 @@
 
 
 原文由开发者文档平台 [Mintlify](https://mintlify.com) 构建和托管。
+

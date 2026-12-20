@@ -185,7 +185,7 @@ AG-UI 源自 CopilotKit 最初与 LangChain 和 CrewAI 的**合作**，将广受
 
 | 框架 | 状态 | AG-UI 资源 |
 | :- | - | - |
-| [A2UI](https://github.com/google/A2UI) | 已支持 | [文档](https://docs.ag-ui.com/concepts/generative-ui-specs.md) |
+| [A2UI](https://a2ui.org/) | 已支持 | [文档](https://docs.ag-ui.com/concepts/generative-ui-specs.md) |
 | [MCP Apps](https://blog.modelcontextprotocol.io/posts/2025-11-21-mcp-apps/) | 已支持 | [文档](https://docs.copilotkit.ai/generative-ui-specs/mcp-apps) |
 
 ### SDK
@@ -276,3 +276,4 @@ AG-UI 客户端可以是终端、移动应用或聊天平台。协议定义的�
 
 
 原文由开发者文档平台 [Mintlify](https://mintlify.com) 构建和托管。
+

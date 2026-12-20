@@ -185,7 +185,7 @@ AG-UI was born from CopilotKit's initial **partnership** with LangChain and Crew
 
 | Framework | Status | AG-UI Resources |
 | :- | - | - |
-| [A2UI](https://github.com/google/A2UI) | Supported | [Docs](https://docs.ag-ui.com/concepts/generative-ui-specs.md) |
+| [A2UI](https://a2ui.org/) | Supported | [Docs](https://docs.ag-ui.com/concepts/generative-ui-specs.md) |
 | [MCP Apps](https://blog.modelcontextprotocol.io/posts/2025-11-21-mcp-apps/) | Supported | [Docs](https://docs.copilotkit.ai/generative-ui-specs/mcp-apps) |
 
 ### SDKs

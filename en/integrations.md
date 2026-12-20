@@ -41,7 +41,7 @@ that demonstrate the protocol's capabilities and versatility.
 
 ## Generative UI
 
-* **[A2UI](https://github.com/google/A2UI)** - Declarative generative UI for generating rich, interactive interfaces
+* **[A2UI](https://a2ui.org/)** - Declarative generative UI for generating rich, interactive interfaces
 * **[MCP Apps](https://blog.modelcontextprotocol.io/posts/2025-11-21-mcp-apps/)** - Render interactive UI components from MCP servers directly in your chat interface
 
 ## SDKs

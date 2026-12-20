@@ -3,7 +3,7 @@ import hljs from 'highlight.js'
 import {readFileSync,existsSync,writeFileSync} from 'node:fs'
 const read=(p:string)=>readFileSync(p,'utf8')
 const ids=[...read('llms.txt').matchAll(/\(https:\/\/docs\.ag-ui\.com\/([^)]+)\.md\)/g)].map(m=>m[1])
-ids.splice(ids.indexOf('integrations/google-adk-js')+1,0,'integrations/omnara')
+ids.splice(ids.indexOf('integrations/google-adk-js')+1,0,'integrations/omnara','a2ui')
 const slug=(s:string)=>s.toLowerCase().replace(/<[^>]*>|&\w+;|[^\p{L}\p{N}\s_-]/gu,'').trim().replace(/\s+/g,'-')
 const routes=new Map(ids.map(s=>[s.replace(/\/index$/,''),s]))
 routes.set('drafts/reasoning','concepts/reasoning')
@@ -12,7 +12,7 @@ function group(s:string){
  const [a,b,c]=s.split('/')
  if(a=='spec')return b=='draft'?'协议规范 · 草案':'协议规范 · 1.0'
  if(a=='sdk')return ({js:'JavaScript',dotnet:'.NET',python:'Python'})[b]+' · '+(c.match(/encoder|proto/) && b=='js'?'编解码':c)
- return ({quickstart:'快速入门',concepts:'核心概念',integrations:'框架集成',drafts:'提案',tutorials:'教程',development:'项目与社区',support:'项目与社区',openbot:'应用与迁移','migrating-to-1-0':'应用与迁移','talk-to-us':'应用与迁移'})[a]||'开始阅读'
+ return ({a2ui:'外部资源',quickstart:'快速入门',concepts:'核心概念',integrations:'框架集成',drafts:'提案',tutorials:'教程',development:'项目与社区',support:'项目与社区',openbot:'应用与迁移','migrating-to-1-0':'应用与迁移','talk-to-us':'应用与迁移'})[a]||'开始阅读'
 }
 const pages=ids.map(id=>{
  const src=(lang:string)=>read(lang+'/'+id+'.md').replace(/\r/g,'').replace(/\n+[^\n]*\[Mintlify\]\(https:\/\/mintlify.com\).*$/s,'').trim()
@@ -68,4 +68,5 @@ for(const p of pages)for(const m of p.zh.matchAll(/href="#\/([^"#]+)(?:#([^"]+))
 }
 console.log(pages.length,missing)
 writeFileSync('assets/pages.js','const pages='+JSON.stringify(pages)+';')
+
 
