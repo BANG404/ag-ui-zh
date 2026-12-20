@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "highlight.js": "^11.13.0",
+    "marked": "15"
+  },
+  "devDependencies": {
+    "playwright-core": "1.55.0"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+work/
+__pycache__/
+*.zip
+.env
+.env.*
+*.log

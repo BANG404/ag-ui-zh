@@ -1,0 +1,25 @@
+*{box-sizing:border-box}html{scroll-padding-top:94px;--ink:#192927;--line:#e3e9e8;--green:#08725d;--muted:#586965}
+body{margin:0;color:var(--ink);font:15px/1.85 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}button,input{font:inherit;color:inherit;background:none;border:0}
+button{cursor:pointer}header{position:sticky;top:0;z-index:4;border-bottom:1px solid var(--line);background:#fffffff5;backdrop-filter:blur(12px)}
+.bar,.layout{max-width:1480px;margin:auto;padding:0 3.6vw}.bar,.brand,label,#pager,section>div{display:flex;align-items:center}
+.bar{height:68px;gap:20px;font-size:14px}.brand{font:bold 23px/1 Arial;letter-spacing:-1px;color:var(--ink);gap:9px}.brand:hover{text-decoration:none}.label{border-left:1px solid #c6d6d1;padding-left:20px;color:var(--muted);line-height:18px}
+.spacer{flex:1}#language{border:1px solid var(--line);border-radius:8px;padding:3px 12px}#menu{display:none}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr) 198px;gap:clamp(34px,4.5vw,76px)}
+aside,#toc{position:sticky;top:69px;height:calc(100vh - 69px);overflow:auto;scrollbar-width:thin;scrollbar-color:#dce6e4 transparent;padding:32px 10px 45px 0}
+aside{display:flex;flex-direction:column}label{border:1px solid #dae4e0;padding:6px 10px;border-radius:9px;gap:6px;color:#697876;background:#f8faf9}
+input{min-width:0;width:100%;outline:none;font-size:14px}label:focus-within{border-color:var(--green)}kbd{line-height:20px;font:12px monospace;border:1px solid var(--line);padding:2px 6px;border-radius:4px}
+nav{overflow:auto;margin-top:12px;scrollbar-width:thin;padding-right:6px}nav a,#toc a{display:block;padding:6px 12px;font-size:14px;line-height:1.65;color:var(--muted);border-radius:6px;margin:1px 0}
+nav a:hover,#toc a:hover,#language:hover{background:#f1f6f4;text-decoration:none}nav b,#toc b{font-size:13px;display:block;padding:18px 12px 6px}nav a.active{background:#e4f5ed;color:#05634e;font-weight:600}nav small{display:block;color:#768381;font-weight:400}
+#toc a{font-size:13px;border-left:1px solid var(--line);border-radius:0}#toc .sub{padding-left:24px}#toc a.current{color:var(--green);border-color:var(--green)}
+main{min-width:0;padding:44px 0}#crumb{font-weight:600;color:var(--green);font-size:14px}
+h1,h2,h3,h4{line-height:1.4;letter-spacing:-.025em}h1{font-size:34px;margin:9px 0 24px}h2{font-size:24px;margin:40px 0 16px}h3{font-size:20px;margin:30px 0 12px}h4{font-size:17px}article a{text-decoration:underline;text-decoration-color:#97c7b9;text-underline-offset:4px}article a:hover{color:#003a30}
+p{margin:14px 0}li{margin:5px 0}ul,ol{padding-left:24px}hr{margin:32px 0;border:none;border-top:1px solid var(--line)}
+blockquote{margin:18px 0;padding:12px 20px;border-left:3px solid #48ad91;background:#f1faf6;border-radius:0 9px 9px 0}blockquote p{margin:5px 0}
+img,video{display:block;max-width:100%;height:auto;margin:24px auto;border-radius:12px}
+code,pre{font: .91em/1.7 Consolas,monospace}code{padding:2px 4px;border-radius:4px;background:#eef3f2}
+section{background:#0d1117;border-radius:12px;margin:20px 0;overflow:hidden;color:#c4cdd6}section>div{font:12px/2 monospace;padding:6px 16px;border-bottom:1px solid #26303a;justify-content:space-between}section pre{margin:0;font-size:14px}pre code.hljs{font:inherit;padding:18px}section button:hover{color:white}
+.table,.diagram{overflow:auto;margin:20px 0;border:1px solid var(--line);border-radius:10px}.diagram{padding:16px;text-align:center}.diagram svg{min-width:min(100%,580px)}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);min-width:100px}th{background:#f4f8f6;white-space:nowrap}tr:last-child td{border:0}
+#pager{margin:44px 0 18px;justify-content:space-between;gap:14px}#pager a{border:1px solid var(--line);padding:12px 16px;border-radius:10px;flex:1}#pager a.next{text-align:right}#pager small{display:block;color:var(--muted)}footer{color:var(--muted);font-size:12px}
+@media(max-width:1100px){.layout{grid-template-columns:220px minmax(0,1fr)}#toc{display:none}}
+@media(max-width:760px){.layout{display:block;padding:0 20px}.bar{gap:9px;height:60px}.brand{font-size:20px}.label{display:none}#menu{display:block}aside{display:none}body.open aside{display:flex;position:fixed;inset:60px 0 0 0;height:auto;z-index:3;background:white;padding:18px}main{padding-top:24px}h1{font-size:28px}h2{font-size:22px}}
